@@ -16,32 +16,6 @@ Antes de empezar, asegúrate de tener instalado en tu equipo:
 
 ---
 
-## Estructura del proyecto
-
-```text
-chef_wordpress/
-├── attributes/
-│   └── default.rb                     # Variables de configuración (multiplataforma Ubuntu y CentOS/AlmaLinux)
-├── recipes/
-│   ├── default.rb                     # Receta principal: orquesta todas las demás recetas
-│   ├── apache.rb                      # Instala y configura Apache y el VirtualHost de WordPress
-│   ├── php.rb                         # Instala PHP, sus extensiones y php-fpm (en RHEL/AlmaLinux)
-│   ├── mysql.rb                       # Instala MySQL y crea la base de datos y usuario de WordPress
-│   └── wordpress.rb                   # Descarga WordPress, crea wp-config.php y ejecuta la instalación inicial con WP-CLI
-├── templates/default/
-│   ├── wordpress.conf.erb             # Plantilla del VirtualHost de Apache
-│   ├── wordpress_db_init.sql.erb      # Script SQL para inicializar la base de datos
-│   └── wp-config.php.erb              # Plantilla de configuración de WordPress
-├── spec/
-│   ├── spec_helper.rb                 # Configuración base de ChefSpec
-│   └── unit/recipes/                  # Aquí van las 5 pruebas unitarias (ChefSpec)
-├── test/integration/default/          # Aquí van las 5 pruebas de integración (InSpec)
-├── kitchen.yml                        # Configuración de Test Kitchen (Ubuntu 22.04 y AlmaLinux 9)
-├── Vagrantfile                        # Configuración directa de Vagrant + Chef (Cinc Solo)
-├── Policyfile.rb                      # Definición de run_list y orígenes del cookbook
-└── metadata.rb                        # Metadatos del cookbook y plataformas soportadas
-```
-
 ---
 
 ## Cómo levantar el servidor WordPress
