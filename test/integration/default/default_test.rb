@@ -1,16 +1,5 @@
-# Chef InSpec test for recipe chef_wordpress::default
-
-# The Chef InSpec reference, with examples and extensive documentation, can be
-# found at https://docs.chef.io/inspec/resources/
-
-unless os.windows?
-  # This is an example test, replace with your own test.
-  describe user('root'), :skip do
-    it { should exist }
-  end
-end
-
-# This is an example test, replace it with your own test.
-describe port(80), :skip do
-  it { should_not be_listening }
-end
+# Pruebas de integración (InSpec) para el cookbook chef_wordpress.
+# Cada integrante del Grupo 9 añadirá sus archivos *_test.rb en este directorio
+# siguiendo la distribución definida en el README.md.
+#
+# Referencia de recursos InSpec: https://docs.chef.io/inspec/resources/

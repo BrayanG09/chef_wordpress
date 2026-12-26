@@ -1,25 +1,43 @@
-.vagrant
+# Vagrant y máquinas virtuales
+.vagrant/
+*.box
+*.ova
+*.vdi
+*.vmdk
+
+# Archivos temporales y backups de editores
 *~
 *#
 .#*
 \#*#
 .*.sw[a-z]
 *.un~
+*.log
 
-# Bundler
+# Bundler / Ruby
 Gemfile.lock
 gems.locked
 bin/*
 .bundle/*
+coverage/
 
-# test kitchen
+# Test Kitchen
 .kitchen/
 kitchen.local.yml
+.kitchen.local.yml
 
 # Chef Infra
 Berksfile.lock
 .zero-knife.rb
 Policyfile.lock.json
+.chef/
 
+# IDEs y editores
 .idea/
+.vscode/
+
+# Sistema operativo (Windows / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
 

@@ -1,0 +1,5 @@
+-- Script SQL idempotente para inicializar la base de datos y usuario de WordPress
+CREATE DATABASE IF NOT EXISTS `<%= @db_name %>` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER IF NOT EXISTS '<%= @db_user %>'@'<%= @db_host %>' IDENTIFIED BY '<%= @db_password %>';
+GRANT ALL PRIVILEGES ON `<%= @db_name %>`.* TO '<%= @db_user %>'@'<%= @db_host %>';
+FLUSH PRIVILEGES;

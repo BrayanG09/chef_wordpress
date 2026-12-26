@@ -1,19 +1,14 @@
+# Metadatos del cookbook de WordPress para el Grupo 9 (UNIR)
 name 'chef_wordpress'
-maintainer 'The Authors'
-maintainer_email 'you@example.com'
+maintainer 'Grupo 9 - UNIR (Brayan Alvarez, Rafael Bautista, Luis Tafur, Nayeli Secaira)'
+maintainer_email 'grupo9@unir.example.com'
 license 'All Rights Reserved'
-description 'Installs/Configures chef_wordpress'
+description 'Installs and configures a ready-to-use WordPress server with Apache, PHP, and MySQL'
 version '0.1.0'
 chef_version '>= 16.0'
 
-# The `issues_url` points to the location where issues for this cookbook are
-# tracked.  A `View Issues` link will be displayed on this cookbook's page when
-# uploaded to a Supermarket.
-#
-# issues_url 'https://github.com/<insert_org_here>/chef_wordpress/issues'
-
-# The `source_url` points to the development repository for this cookbook.  A
-# `View Source` link will be displayed on this cookbook's page when uploaded to
-# a Supermarket.
-#
-# source_url 'https://github.com/<insert_org_here>/chef_wordpress'
+# Plataformas soportadas (familias Debian/Ubuntu y RHEL/CentOS/AlmaLinux)
+supports 'ubuntu', '>= 20.04'
+supports 'centos', '>= 8.0'
+supports 'almalinux', '>= 8.0'
+supports 'redhat', '>= 8.0'
