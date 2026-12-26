@@ -1,4 +1,4 @@
-# Cookbook `chef_wordpress
+# Cookbook chef_wordpress
 
 Automatización completa con **Chef** para instalar y configurar un servidor **WordPress** (Apache + PHP + MySQL) listo para usar sobre una máquina virtual gestionada con **Vagrant**. Al finalizar el aprovisionamiento, el primer blog queda operativo de inmediato sin pasar por el asistente manual de instalación.
 
@@ -68,8 +68,6 @@ Una vez aprovisionadas, puedes abrir el blog directamente en tu navegador:
 | **WordPress Sitio** | Título del blog | `Blog WordPress - Grupo 9 UNIR` |
 | **MySQL** | Base de datos | `wordpress_db` |
 | **MySQL** | Usuario / Contraseña | `wp_user` / `WpSecurePass2026!` |
-
-*(Todos estos valores se pueden personalizar en `attributes/default.rb`).*
 ---
 
 ## Cómo ejecutar las pruebas
